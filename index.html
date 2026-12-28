@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPTV Player — Lecteur M3U &amp; Xtream pour TV LG et Samsung</title>
+<meta name="description" content="IPTV Player : lecteur IPTV pour téléviseurs LG webOS et Samsung Tizen. Playlists M3U, comptes Xtream Codes, guide EPG XMLTV, films et séries.">
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #9198a1;
+    --accent: #e6007e;
+    --accent-2: #58a6ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  header {
+    padding: 64px 24px 48px;
+    text-align: center;
+    background: linear-gradient(180deg, #161b22 0%, var(--bg) 100%);
+  }
+  .badge {
+    display: inline-block;
+    font-size: 13px;
+    color: var(--accent-2);
+    border: 1px solid var(--accent-2);
+    border-radius: 999px;
+    padding: 2px 14px;
+    margin-bottom: 20px;
+  }
+  h1 { font-size: 42px; letter-spacing: -0.5px; margin-bottom: 12px; }
+  h1 span { color: var(--accent); }
+  .tagline { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0 auto 28px; }
+  .cta {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+    font-size: 17px;
+    padding: 14px 36px;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  .cta:hover { filter: brightness(1.1); }
+  .price-note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+  main { max-width: 1040px; margin: 0 auto; padding: 24px; }
+  section { margin: 48px 0; }
+  h2 { font-size: 26px; margin-bottom: 20px; border-left: 4px solid var(--accent); padding-left: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+  }
+  .card h3 { font-size: 17px; margin-bottom: 8px; color: var(--accent-2); }
+  .card p { font-size: 15px; color: var(--muted); }
+  ul { list-style: none; }
+  li { padding: 6px 0 6px 26px; position: relative; font-size: 15.5px; }
+  li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 10px; overflow: hidden; }
+  th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 15px; }
+  th { background: #21262d; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); }
+  tr:last-child td { border-bottom: none; }
+  .screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .screens img { width: 100%; border-radius: 10px; border: 1px solid var(--border); display: block; }
+  .legal {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    color: var(--muted);
+    font-size: 14px;
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+  }
+  footer a { color: var(--accent-2); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">LG webOS &amp; Samsung Tizen</div>
+  <h1>IPTV <span>Player</span></h1>
+  <p class="tagline">Le lecteur IPTV simple et complet pour votre téléviseur : playlists M3U, comptes Xtream Codes, guide de programmes, films et séries — le tout en français.</p>
+  <a class="cta" href="#acheter">Acheter la licence — 14,99 $</a>
+  <p class="price-note">Paiement unique · Licence personnelle · Mises à jour de cette version incluses</p>
+</header>
+
+<main>
+
+<section>
+  <h2>Fonctionnalités</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Playlists M3U</h3>
+      <p>Chargez plusieurs listes M3U/M3U8 en une seule fois, gestion automatique des doublons, sources désactivables sans perte de configuration.</p>
+    </div>
+    <div class="card">
+      <h3>Comptes Xtream Codes</h3>
+      <p>Ajoutez et basculez entre comptes Xtream. Accès aux chaînes, films et séries directement depuis vos identifiants.</p>
+    </div>
+    <div class="card">
+      <h3>Guide EPG (XMLTV)</h3>
+      <p>Guide de programmes complet, rappels d'émissions, replay et timeshift sur les chaînes qui le supportent.</p>
+    </div>
+    <div class="card">
+      <h3>Films &amp; Séries</h3>
+      <p>Catalogues VOD en grille avec affiches, détails, reprise de visionnage et sous-titres (WebVTT, SRT, ASS/SSA).</p>
+    </div>
+    <div class="card">
+      <h3>Configuration depuis le téléphone</h3>
+      <p>Scannez un QR code pour ajouter playlists, comptes et guides depuis votre mobile — sans saisie au clavier de la télé.</p>
+    </div>
+    <div class="card">
+      <h3>Interface 100 % française</h3>
+      <p>Menus, réglages et guide entièrement traduits. Navigation à la télécommande (D-pad / Magic Remote) pensée pour le salon.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Compatibilité</h2>
+  <table>
+    <tr><th>Plateforme</th><th>Version minimale</th><th>Format</th></tr>
+    <tr><td>LG webOS</td><td>webOS 4+</td><td>.ipk</td></tr>
+    <tr><td>Samsung Tizen</td><td>Tizen 4.0+</td><td>.tpk</td></tr>
+    <tr><td>Ordinateur (prévisualisation)</td><td>Chrome / Edge / Firefox récents</td><td>Web</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Captures d'écran</h2>
+  <div class="screens">
+    <img src="screens/1.png" alt="Liste des chaînes" loading="lazy">
+    <img src="screens/2.png" alt="Catalogue de films" loading="lazy">
+    <img src="screens/3.png" alt="Aperçu du direct" loading="lazy">
+    <img src="screens/4.png" alt="Guide de programmes" loading="lazy">
+  </div>
+</section>
+
+<section id="acheter">
+  <h2>Acheter</h2>
+  <div class="card">
+    <h3>Licence IPTV Player — 14,99 $</h3>
+    <p>Paiement unique (par carte bancaire via Paddle). Vous recevez votre clé de licence par e-mail, pour un usage personnel sur vos téléviseurs. Les mises à jour de cette version sont incluses.</p>
+    <p style="margin-top:12px;"><strong>Note :</strong> ce produit est un lecteur logiciel. Aucun contenu TV n'est fourni ni inclus — vous connectez vos propres sources (playlists ou comptes que vous détenez légalement).</p>
+    <h3 style="margin-top:20px;">Pack Installation — 19,99 $</h3>
+    <p>Licence complète <strong>+ installation de l'application sur votre téléviseur</strong> (LG ou Samsung) à distance, avec configuration de votre première source et prise en main de l'interface. Vous êtes accompagné jusqu'à la lecture.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Informations légales</h2>
+  <div class="legal">
+    <p><strong>Licence logicielle :</strong> ce logiciel est distribué sous licence Apache License 2.0 (version modifiée). L'achat vous confère une licence d'utilisation personnelle du logiciel.</p>
+    <p style="margin-top:8px;"><strong>Usage responsable :</strong> IPTV Player est un simple lecteur. L'utilisateur est seul responsable de l'origine légale des sources qu'il configure (playlists M3U, comptes Xtream). Aucun contenu de diffusion n'est fourni avec ce logiciel.</p>
+    <p style="margin-top:8px;"><strong>Données :</strong> ce site ne collecte aucune donnée personnelle. Les paiements sont traités par Paddle (merchant of record).</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>IPTV Player — © 2026 · <a href="https://github.com/lennylxx/webos-iptv-player">Projet open source</a> · <a href="mailto:nadirazib74@gmail.com">Assistance</a></p>
+</footer>
+
+</body>
+</html>
